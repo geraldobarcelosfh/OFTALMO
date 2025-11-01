@@ -1,8 +1,61 @@
 # Prontuário Oftalmológico
 
-Este é um projeto para a criação de um prontuário eletrônico para uma clínica oftalmológica, com backend em Go e frontend em Angular.
+Este é um projeto para a criação de um prontuário eletrônico para uma clínica oftalmológica, com backend em Go e frontend em Angular, seguindo as normas da LGPD e do CFM.
 
-## Considerações Iniciais
+## Tecnologias Utilizadas
+
+*   **Backend:** [Go](https://golang.org/)
+*   **Frontend:** [Angular](https://angular.io/)
+
+## Estrutura do Projeto
+
+O projeto está organizado em um monorepo com as seguintes pastas:
+
+*   `/backend`: Contém a aplicação em Go.
+*   `/frontend`: Contém a aplicação em Angular.
+
+## Como Executar o Projeto
+
+### Pré-requisitos
+
+*   [Go](https://golang.org/doc/install) (versão 1.18 ou superior)
+*   [Node.js](https://nodejs.org/en/download/) e [npm](https://www.npmjs.com/get-npm)
+*   [Angular CLI](https://angular.io/cli)
+
+### Backend
+
+1.  **Navegue até a pasta do backend:**
+    ```bash
+    cd backend
+    ```
+
+2.  **Execute o servidor:**
+    ```bash
+    go run main.go
+    ```
+
+    O servidor estará rodando em `http://localhost:8080`.
+
+### Frontend
+
+1.  **Navegue até a pasta do frontend:**
+    ```bash
+    cd frontend/prontuario-app
+    ```
+
+2.  **Instale as dependências:**
+    ```bash
+    npm install
+    ```
+
+3.  **Inicie o servidor de desenvolvimento:**
+    ```bash
+    npm start
+    ```
+
+    A aplicação estará disponível em `http://localhost:4200`.
+
+## Considerações sobre LGPD e CFM
 
 O desenvolvimento deste projeto deve seguir rigorosamente as normas da Lei Geral de Proteção de Dados (LGPD) e as resoluções do Conselho Federal de Medicina (CFM) para garantir a segurança, privacidade e confidencialidade das informações dos pacientes.
 
